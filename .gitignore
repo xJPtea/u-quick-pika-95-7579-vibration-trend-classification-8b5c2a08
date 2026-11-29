@@ -1,0 +1,8 @@
+kit.tar.gz
+u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08-kit/
+out/
+__pycache__/
+PLAN.md
+BUILD_LOG.md
+POSTMORTEM.md
+test_synth.py
